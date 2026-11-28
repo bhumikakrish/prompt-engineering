@@ -1,0 +1,68 @@
+Intelligent Meeting Scheduler
+
+Introduction:
+This project aims to find the most suitable time for scheduling meetings based on the availability of all participants. The system considers available time slots, meeting duration, and scheduling restrictions before selecting a meeting time. It helps save time, avoid scheduling conflicts, and makes meeting planning easier.
+
+Prompt:
+
+Check the available time slots and all scheduling conditions carefully.
+Select a suitable meeting time that matches the required duration and the availability of all participants. Ensure that the selected slot does not conflict with anyone's schedule and follows all given time restrictions. Choose only from the available slots provided. Do not assume, modify, or create any availability details. If no suitable slot is available, return NO_AVAILABLE_SLOT. Provide only the selected time slot or NO_AVAILABLE_SLOT without any additional explanation.
+
+Sample Inputs and Expected Outputs
+
+1. Input:
+Available Slots: 9:00 AM – 10:00 AM, 11:00 AM – 12:00 PM. Duration: 1 hour. All participants are available from 11:00 AM to 12:00 PM.
+
+Expected Output:
+11:00 AM – 12:00 PM
+
+2. Input:
+Available Slots: 10:00 AM – 11:00 AM, 1:00 PM – 2:00 PM. Duration: 1 hour. Manager is unavailable from 10:00 AM to 11:00 AM.
+
+Expected Output:
+1:00 PM – 2:00 PM
+
+3. Input:
+Available Slots: 9:00 AM – 10:00 AM, 2:00 PM – 3:00 PM. Duration: 1 hour. All participants are available only from 9:00 AM to 10:00 AM.
+
+Expected Output:
+9:00 AM – 10:00 AM
+
+4. Input:
+Available Slots: 10:00 AM – 10:30 AM, 2:00 PM – 3:00 PM. Duration: 1 hour.
+
+Expected Output:
+2:00 PM – 3:00 PM
+
+5. Input:
+Available Slots: 9:00 AM – 10:00 AM, 11:00 AM – 12:00 PM. Duration: 1 hour. All participants are unavailable during both slots.
+
+Expected Output:
+NO_AVAILABLE_SLOT
+
+6. Input:
+Available Slots: 1:00 PM – 2:00 PM, 3:00 PM – 4:00 PM. Duration: 1 hour. Meetings must finish before 4:00 PM. All participants are available in both slots.
+
+Expected Output:
+1:00 PM – 2:00 PM
+
+7. Input:
+Available Slots: 10:00 AM – 11:00 AM, 2:00 PM – 3:00 PM. Duration: 2 hours.
+
+Expected Output:
+NO_AVAILABLE_SLOT
+
+8. Input:
+Available Slots: 9:00 AM – 10:00 AM, 12:00 PM – 1:00 PM. Duration: 1 hour. One participant is unavailable from 12:00 PM to 1:00 PM.
+
+Expected Output:
+9:00 AM – 10:00 AM
+
+9. Input:
+Available Slots: 11:00 AM – 12:00 PM, 2:00 PM – 3:00 PM. Duration: 1 hour. Manager is unavailable from 11:00 AM to 12:00 PM.
+
+Expected Output:
+2:00 PM – 3:00 PM
+
+    
+

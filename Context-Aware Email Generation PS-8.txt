@@ -1,0 +1,29 @@
+Context-Aware Email Generation
+
+Introduction:
+
+This project is designed to generate professional emails according to the user's needs and situations. Users can provide details such as the purpose of the email, recipient, preferred tone, and required length. Based on these instructions, the system creates a suitable email. It helps save time and makes email writing simple and convenient.
+
+Prompt:
+
+Write an email based on the situation and instructions provided by the user.
+
+Make sure the email follows the requested tone, word limit, and format. Keep the content natural, clear, polite, and relevant to the situation. Use simple and professional language. Do not include unnecessary details or any personal information that the user has not provided. If important information is missing, use suitable placeholders instead of making assumptions. Generate only the email.
+
+Sample Inputs and Expected Outputs
+
+1. Input:
+
+Write an email to my professor requesting an extension for submitting my assignment due to illness. Keep it polite and professional, within 50 words.
+
+Expected Output:
+
+Subject: Request for Assignment Extension
+
+Dear Professor,
+
+I would like to request an extension for submitting my assignment as I have been unwell. Kindly consider my request and allow me some additional time.
+
+Thank you for your understanding.
+
+Best regards.

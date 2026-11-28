@@ -1,0 +1,30 @@
+Medical Triage Classification
+
+Introduction:
+
+This project aims to assess the seriousness of a patient's health condition by understanding the symptoms they report. It helps classify patient queries according to their urgency, allowing healthcare professionals to identify patients who may require immediate medical attention. The system provides one of four categories: EMERGENCY, URGENT, ROUTINE, or INSUFFICIENT_DATA.
+
+Prompt:
+
+Read the patient's query carefully and understand the severity of the symptoms described.
+
+Classify the patient's query into EMERGENCY, URGENT, ROUTINE, or INSUFFICIENT_DATA according to the given triage guidelines.
+
+If the symptoms suggest a life-threatening condition, classify the query as EMERGENCY. If the patient requires medical attention in a short period, choose URGENT. For mild symptoms or general health-related questions, select ROUTINE. If the information provided is insufficient to determine the seriousness of the condition, return INSUFFICIENT_DATA.
+
+Do not assume or add symptoms that the patient has not mentioned. Always give priority to emergency warning signs when they are reported. Carefully evaluate the patient's concern and return only the most appropriate category.
+
+The final response must contain only one category without any explanation, recommendation, or additional text.
+
+Sample Inputs and Expected Outputs
+Sample Input	Expected Output
+I suddenly feel very weak on one side of my body and cannot speak clearly.	EMERGENCY
+I have been experiencing a fever along with a sore throat for two days.		URGENT
+I have a slight cough, but I can do my daily activities normally.		ROUTINE
+I suddenly developed severe breathing difficulty while walking.			EMERGENCY
+I have been feeling nauseous and have vomited several times today.		URGENT
+I want to know how often I should have a general health checkup.		ROUTINE
+I have a small skin rash that does not cause any pain.				ROUTINE
+I am experiencing sudden severe abdominal pain.					EMERGENCY
+I have been feeling sick for some time.						INSUFFICIENT_DATA
+I have a mild headache and feel slightly tired today.				ROUTINE
